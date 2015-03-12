@@ -6,7 +6,7 @@ Wiki is in progress
 ## most important Drawer settings
 
 ## Header Types
-### Account
+### HeadItem
 ### NONE
 ### Custom
 ### Image
