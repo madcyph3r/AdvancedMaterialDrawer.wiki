@@ -1,1 +1,1 @@
-Please see the issue on #30
+Please see the issue on [#30](https://github.com/madcyph3r/AdvancedMaterialDrawer/pull/30)
